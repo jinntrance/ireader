@@ -1,0 +1,9 @@
+# Binaries
+ireader
+ireader.exe
+
+# macOS
+.DS_Store
+
+# Local Mock Device Folder
+mock_device/
